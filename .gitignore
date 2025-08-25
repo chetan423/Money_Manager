@@ -1,0 +1,19 @@
+# === Backend (Spring Boot) ===
+target/
+*.log
+*.class
+
+# === Frontend (React) ===
+node_modules/
+build/
+dist/
+
+# === Environment files ===
+.env
+
+# === IDE files ===
+.idea/
+*.iml
+*.classpath
+*.project
+.vscode/

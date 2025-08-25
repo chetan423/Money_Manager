@@ -1,0 +1,59 @@
+# 💰 Money Manager
+
+A **full-stack Money Manager application** built with **Spring Boot + React** that allows users to track income, expenses, analyze data, and manage transactions with authentication and modern UI features.  
+
+---
+
+## 📌 Project Status
+- 🔨 Currently working on the **Backend (Spring Boot + MySQL + JPA + JWT Security)**  
+- 🎨 Frontend (**React + Tailwind CSS + Charts**) will be implemented after backend completion  
+
+---
+
+## 🔧 Features Planned:
+- ✅ Manage Income and Expense with validation  
+- ✅ Register and Login with secure JWT Authentication  
+- ✅ Upload Profile Picture to **Cloudinary**  
+- ✅ Custom Emoji Picker for better UX  
+- ✅ Analyze data with **React Charts**  
+- ✅ Download and Email Transactions  
+- ✅ Send Daily Email Reminders  
+
+---
+
+## 📁 Tech Stack
+
+### Backend (In Progress)
+- ☕ Spring Boot  
+- 🗄️ Spring Data JPA  
+- 🐬 MySQL  
+- 🔐 Spring Security with JWT Authentication  
+
+### Frontend (Upcoming Work)
+- ⚛️ React.js  
+- 📡 Axios  
+- 🎨 Tailwind CSS  
+- 🔔 React Hot Toast  
+- 😊 Emoji Picker  
+- 📊 React Charts  
+- 🖼️ Lucide React  
+
+---
+
+## ⚡ Getting Started  
+
+### Prerequisites
+- Node.js (>= 16)  
+- MySQL Database  
+- Java 17+  
+- Maven  
+
+---
+
+### 🔹 Backend Setup  
+```bash
+# Go to backend folder
+cd backend/money-manager-backend
+
+# Build and run the project
+mvn spring-boot:run
